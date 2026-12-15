@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f1e8">
+  <meta name="description" content="Naomika's Annaprasan ceremony invitation">
+  <title>Naomika | Annaprasan Invitation</title>
+  <link rel="manifest" href="manifest.webmanifest">\n  <link rel="apple-touch-icon" href="assets/app-icon-192.png">\n  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="invitation" aria-label="Naomika's Annaprasan invitation">
+    <section class="page cover" id="page-1" aria-label="Invitation cover">
+      <img src="assets/page-1.jpg" alt="Naomika's Annaprasan invitation cover">
+      <button class="cover-open" type="button" aria-label="Tap to open invitation" onclick="openInvitation()"></button>
+    </section>
+
+    <section class="page" id="page-2" aria-label="English invitation">
+      <img src="assets/page-2.jpg" alt="English invitation">
+    </section>
+
+    <section class="page linked-page" id="page-3" aria-label="English celebration details">
+      <img src="assets/page-3.jpg" alt="Celebration timeline, venue and RSVP details">
+      <div id="hotspots-3" class="hotspots"></div>
+    </section>
+
+    <section class="page" id="page-4" aria-label="Bengali invitation">
+      <img src="assets/page-4.jpg" alt="Bengali invitation">
+    </section>
+
+    <section class="page linked-page" id="page-5" aria-label="Bengali celebration details">
+      <img src="assets/page-5.jpg" alt="Bengali celebration timeline, venue and RSVP details">
+      <div id="hotspots-5" class="hotspots"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>\n  <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");</script>
+</body>
+</html>
